@@ -1,8 +1,8 @@
-`*# Привет! 👋 Я [Имя]*`
+**Привет! 👋 Я Соня**
 
-`*💡 Python-разработчик, интересуюсь Backend.*`
+**💡 Python-разработчик, интересуюсь Backend.**
 
-`*## 🔧 Мои Hard Skills:*`
+**🔧 Мои Hard Skills:**
 
 - `*Python, ООП, алгоритмы*`
 - `*Telegram, pyrogram*`
@@ -10,10 +10,10 @@
 - `*Flask, REST API*`
 - `*SQLite*`
 
-`*## 📌 Мои проекты:*`
+**📌 Мои проекты:**
 
 - `*Flask API для погоды*`
 - `*Telegram бот с мини-играми*`
 - `*Модель предсказания цен*`
 
-`*📫 Контакты: [Telegram](https://t.me/svyatayataya)
+**📫 Контакты: [Telegram](https://t.me/svyatayataya)**
